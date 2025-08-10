@@ -6,7 +6,7 @@ brew install kingfisher
 
 Pre-built binaries are available on the [Releases](https://github.com/mongodb/kingfisher/releases) page.
 
-### UBI
+### Installation via [UBI](https://github.com/houseabsolute/ubi)
 ```bash
 curl --silent --location \\
 https://raw.githubusercontent.com/houseabsolute/ubi/master/bootstrap/bootstrap-ubi.sh \| \\
