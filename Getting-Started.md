@@ -24,9 +24,9 @@ powershell -exec bypass -c "Invoke-WebRequest -URI 'https://raw.githubuserconten
 Requires Docker for Linux builds and the appropriate host platform for macOS or Windows builds.
 
 ```bash
-make linux
-make darwin
-./buildwin.bat -force
+make linux #requires Docker
+make darwin #requires a macOS host
+./buildwin.bat -force #requires a Windows host with Visual Studio and Chocolatey
 ```
 
 ### Verify Installation
