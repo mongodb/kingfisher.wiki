@@ -13,32 +13,32 @@ https://raw.githubusercontent.com/houseabsolute/ubi/master/bootstrap/bootstrap-u
 sh && \\
 ubi --project mongodb/kingfisher --in "$HOME/bin"
 ```
- 
+
 ```powershell
 powershell -exec bypass -c "Invoke-WebRequest -URI 'https://raw.githubusercontent.com/houseabsolute/ubi/master/bootstrap/bootstrap-ubi.ps1' -UseBasicParsing \| Invoke-Expression" && ubi --project mongodb/kingfisher --in .
 ```
- 
+
 ### From Source
 Requires Docker for Linux builds and the appropriate host platform for macOS or Windows builds.
- 
+
 ```bash
 make linux
 make darwin
 ./buildwin.bat -force
 ```
- 
+
 ### Verify Installation
- 
+
 Check that Kingfisher was installed correctly and view the available commands:
- 
+
 ```bash
 kingfisher --version
 kingfisher --help
 ```
- 
+
 The `--help` output lists all available subcommands and flags. For deeper CLI
 help on a specific command, run `kingfisher <command> --help`.
- 
+
 ## Run Kingfisher in Docker
 ```bash
 # GitHub Container Registry
