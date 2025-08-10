@@ -56,7 +56,7 @@ docker run --rm \
 ghcr.io/mongodb/kingfisher:latest \
 scan --git-url https://github.com/org/private_repo.git
 ```
- 
+
 ## First Scan
 ```bash
 kingfisher scan /path/to/code
@@ -64,7 +64,7 @@ kingfisher scan /path/to/code
  
 ## What's Next?
  
-After your first scan, explore the [Usage](Usage.md) section to learn how to
+After your first scan, explore the [Usage](https://github.com/mongodb/kingfisher/wiki/Usage) section to learn how to
 scan additional targets such as Git repositories, S3 buckets, Docker images,
 Jira issues, and Slack messages. The Usage section also walks through managing
 baselines, writing custom rules, and other advanced workflows.
