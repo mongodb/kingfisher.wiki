@@ -15,16 +15,16 @@ Kingfisher is a blazingly fast secret-scanning and live validation tool built in
 - Baseline management: generate and track baselines to suppress known secrets
  
 ## Supported Targets
-- [Local directories and Git repositories](Usage.md#scanning-git-repositories)
-- [GitHub and GitLab via their APIs](Usage.md#scanning-hosted-git-services)
-- [AWS S3 buckets](Usage.md#scanning-s3-buckets)
-- [Docker images and container archives](Usage.md#scanning-docker-images)
-- [Jira issues and projects](Usage.md#scanning-jira-issues)
-- [Slack messages and channels](Usage.md#scanning-slack-messages)
+- [Local directories and Git repositories](https://github.com/mongodb/kingfisher/wiki/Usage#scanning-git-repositories)
+- [GitHub and GitLab via their APIs](https://github.com/mongodb/kingfisher/wiki/Usage#scanning-hosted-git-services)
+- [AWS S3 buckets](https://github.com/mongodb/kingfisher/wiki/Usage#scanning-s3-buckets)
+- [Docker images and container archives](https://github.com/mongodb/kingfisher/wiki/Usage#scanning-docker-images)
+- [Jira issues and projects](https://github.com/mongodb/kingfisher/wiki/Usage#scanning-jira-issues)
+- [Slack messages and channels](https://github.com/mongodb/kingfisher/wiki/Usage#scanning-slack-messages)
  
 ## Documentation
-- [Getting Started](Getting-Started.md)
-- [Usage](Usage.md)
+- [Getting Started](https://github.com/mongodb/kingfisher/wiki/Getting-Started)
+- [Usage](https://github.com/mongodb/kingfisher/wiki/Usage)
 - Additional docs are located in the project's `docs/` directory.
  
 ## Business Value
