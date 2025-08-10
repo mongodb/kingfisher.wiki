@@ -34,7 +34,7 @@ Kingfisher is a blazingly fast secret-scanning and live validation tool built in
 - Accelerate dev workflows
  
 ## Benchmark Results
-See [docs/COMPARISON.md](../docs/COMPARISON.md) for runtime comparisons.
+See [docs/COMPARISON.md](https://github.com/mongodb/kingfisher/blob/main/docs/COMPARISON.md) for runtime comparisons.
  
 ## License
-Apache 2.0. See [LICENSE](../LICENSE).
+Apache 2.0
