@@ -1,12 +1,11 @@
 ## Installation
- 
 ### Homebrew
 ```bash
 brew install kingfisher
 ```
- 
+
 Pre-built binaries are available on the [Releases](https://github.com/mongodb/kingfisher/releases) page.
- 
+
 ### UBI
 ```bash
 curl --silent --location \\
