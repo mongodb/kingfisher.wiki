@@ -9,10 +9,8 @@ Pre-built binaries are available on the [Releases](https://github.com/mongodb/ki
 ### Installation via [UBI](https://github.com/houseabsolute/ubi)
 **macOS / Linux**
 ```bash
-curl --silent --location \
-https://raw.githubusercontent.com/houseabsolute/ubi/master/bootstrap/bootstrap-ubi.sh | \
-sh && \
-ubi --project mongodb/kingfisher --in "$HOME/bin"
+curl --silent --location https://raw.githubusercontent.com/houseabsolute/ubi/master/bootstrap/bootstrap-ubi.sh | sh && \
+  ubi --project mongodb/kingfisher --in "$HOME/bin"
 ```
 
 **Windows**
