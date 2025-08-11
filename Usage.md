@@ -1,14 +1,14 @@
 This page provides detailed examples for scanning each supported target and highlights common options for tailoring scans to your workflow.
  
 ## Scanning Git Repositories
- 
+
 ### Local working directory
 Scan the current checkout of a repository:
- 
+
 ```bash
 kingfisher scan /path/to/repo
 ```
- 
+
 ### Entire Git history
 Include all commits by enabling the Git history scanner:
  
