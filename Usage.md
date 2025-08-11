@@ -203,7 +203,7 @@ severity: high
 
 The four-field formula (rule SHA-1, origin label, start & end offsets) hashed
 with XXH3-64 creates Kingfisher's 64-bit finding fingerprint. See
-[docs/FINGERPRINT.md](../docs/FINGERPRINT.md) for details.
+[docs/FINGERPRINT.md](https://github.com/mongodb/kingfisher/blob/main/docs/FINGERPRINT.md) for details.
  
 ## Rule Performance Profiling
 
@@ -216,4 +216,3 @@ matches each rule produced along with its slowest and average match times.
 ```bash
 kingfisher scan --help
 ```
-
