@@ -15,14 +15,14 @@ Include all commits by enabling the Git history scanner:
 ```bash
 kingfisher scan --git-history /path/to/repo
 ```
- 
+
 ### Remote repository URL
 Scan a repository without cloning it locally:
  
 ```bash
 kingfisher scan --git-url https://github.com/org/repo.git
 ```
- 
+
 ### Specific branch or commit
 Limit the scan to a branch or commit hash:
  
@@ -30,20 +30,20 @@ Limit the scan to a branch or commit hash:
 kingfisher scan --git-url https://github.com/org/repo.git --git-branch main
 kingfisher scan --git-url https://github.com/org/repo.git --git-commit 0123abcd
 ```
- 
+
 ## Scanning Hosted Git Services
- 
+
 Kingfisher can interact with Git hosting providers over their APIs.
  
 ### GitHub
- 
+
 List repositories for a user or organization:
  
 ```bash
 kingfisher github repos list --user my-user
 kingfisher github repos list --organization my-org
 ```
- 
+ 
 Scan a private repository by passing a token via the `KF_GITHUB_TOKEN`
 environment variable:
  
@@ -52,7 +52,7 @@ KF_GITHUB_TOKEN=ghp_... kingfisher scan --git-url https://github.com/org/private
 ```
  
 ### GitLab
- 
+
 Use the GitLab token in `KF_GITLAB_TOKEN` to scan a project:
  
 ```bash
@@ -66,7 +66,7 @@ kingfisher gitlab projects list --group my-group
 ```
  
 ## Scanning S3 Buckets
- 
+
 Provide AWS credentials with the standard `AWS_*` environment variables or an
 `--aws-profile` value:
  
@@ -82,7 +82,7 @@ kingfisher scan --s3-bucket my-bucket --aws-profile prod
 ```
  
 ## Scanning Docker Images
- 
+
 ```bash
 # Scan a local image
 kingfisher docker image scan alpine:latest
@@ -95,7 +95,7 @@ kingfisher docker archive scan ./image.tar
 ```
  
 ## Scanning Jira Issues
- 
+
 Authenticate with `KF_JIRA_TOKEN` and specify the site URL:
 
 **Scan Jira issues matching a JQL query**
@@ -129,7 +129,7 @@ KF_SLACK_TOKEN=xoxb-... kingfisher slack workspace scan
 ```
  
 ## Baseline Management
- 
+
 Generate a baseline file to suppress known secrets and keep only new findings:
  
 ```bash
@@ -143,13 +143,13 @@ kingfisher scan /src --baseline-file baseline.yml
 ```
  
 ## List Builtin Rules
- 
+
 ```bash
 kingfisher rules list
 ```
  
 ## Custom Rules
- 
+
 Scan using only custom rules:
  
 ```bash
@@ -184,7 +184,7 @@ severity: high
 ```
  
 ## Notable Scan Options
- 
+
 - `--no-dedup`: Report every occurrence of a finding (disable default de-duplication)
 - `--confidence <LEVEL>`: (low\|medium\|high)
 - `--min-entropy <VAL>`: Override default threshold
@@ -200,19 +200,19 @@ severity: high
 - `--max-filesize <BYTES>`: Skip files larger than the provided size
  
 ## Finding Fingerprint
- 
+
 The four-field formula (rule SHA-1, origin label, start & end offsets) hashed
 with XXH3-64 creates Kingfisher's 64-bit finding fingerprint. See
 [docs/FINGERPRINT.md](../docs/FINGERPRINT.md) for details.
  
 ## Rule Performance Profiling
- 
+
 Use `--rule-stats` to collect timing information for every rule. After
 scanning, the summary prints a Rule Performance Stats section showing how many
 matches each rule produced along with its slowest and average match times.
  
 ## CLI Options
- 
+
 ```bash
 kingfisher scan --help
 ```
