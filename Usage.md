@@ -195,9 +195,8 @@ severity: high
 - `--exclude <PATTERN>`: Skip any file or directory whose path matches this glob pattern
 - `--baseline-file <FILE>`: Ignore matches listed in a baseline YAML file
 - `--manage-baseline`: Create or update the baseline file with current findings
-- `--threads <N>`: Limit the number of worker threads
-- `--output-format <FMT>`: Choose `human`, `json`, or `sarif`
-- `--max-filesize <BYTES>`: Skip files larger than the provided size
+- `--output-format <FMT>`: Choose `pretty`, `json`, `jsonl`, `bson` or `sarif`
+- `--max-file-size <MB>`: Skip files larger than the provided size
  
 ## Finding Fingerprint
 
