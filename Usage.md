@@ -97,11 +97,22 @@ kingfisher docker archive scan ./image.tar
 ## Scanning Jira Issues
  
 Authenticate with `KF_JIRA_TOKEN` and specify the site URL:
- 
+
+**Scan Jira issues matching a JQL query**
 ```bash
-KF_JIRA_TOKEN=abc123 kingfisher jira issues scan --site https://mycompany.atlassian.net --jql 'project = KF'
+KF_JIRA_TOKEN="token" kingfisher scan \
+    --jira-url https://jira.company.com \
+    --jql "project = TEST AND status = Open" \
+    --max-results 500
 ```
- 
+
+***Scan the last 1,000 Jira issues**
+```bash
+KF_JIRA_TOKEN="token" kingfisher scan \
+  --jira-url https://jira.mongodb.org \
+  --jql 'ORDER BY created DESC' \
+  --max-results 1000
+```
 The `--jql` flag accepts any Jira Query Language expression, allowing targeted
 scans across projects or specific issue sets.
  
