@@ -67,7 +67,7 @@ kingfisher gitlab projects list --group my-group
  
 ## Scanning S3 Buckets
 
-Provide AWS credentials with the standard `AWS_*` environment variables or an
+Provide AWS credentials with `KF_AWS_KEY` and `KF_AWS_SECRET` environment variables or an
 `--aws-profile` value:
  
 ```bash
